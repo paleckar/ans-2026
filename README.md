@@ -22,7 +22,8 @@
 | 1. | [Lineární klasifikace](assignments/linear_classification.ipynb) | 20 (32) | 20.10.2026 |
 | 2. | [Dvouvrstvý perceptron](assignments/two_layer_perceptron.ipynb) | 14 (17) | 3.11.2026  |
 | 3. | [Autograd](assignments/autograd.ipynb)                          | 33 (33) | 10.11.2026 |
-| 4. | [Perceptron autogradem](assignments/perceptron_autograd.ipynb)  | 29 (43) | 24.11.2026 |
+| 4. | [Perceptron autogradem](assignments/perceptron_autograd.ipynb)  | 27 (41) | 24.11.2026 |
+| 5. | [Neural knihovna](assignments/neural_library.ipynb)             | 18 (54) | 1.12.2026  |
 
 
 ## Nastavení

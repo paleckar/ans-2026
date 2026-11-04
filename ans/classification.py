@@ -330,6 +330,46 @@ class TwoLayerPerceptronAutograd:
         return model
 
 
+class AutogradClassifier(ans.nn.Module):
+    def __init__(self, backbone: ans.nn.Module, optimizer: ans.nn.Optimizer) -> None:
+        self.backbone = backbone
+        self.optimizer = optimizer
+
+    def train_step(
+        self,
+        inputs: torch.Tensor,
+        targets: torch.Tensor,
+        learning_rate: float = 1e-3,
+    ) -> tuple[float, torch.Tensor]:
+        ########################################
+        # TODO: implement
+
+        raise NotImplementedError
+
+        # ENDTODO
+        ########################################
+
+        return loss.data.item(), logits.data
+
+    def val_step(self, inputs: torch.Tensor, targets: torch.Tensor) -> tuple[float, torch.Tensor]:
+        ########################################
+        # TODO: implement
+
+        raise NotImplementedError
+
+        # ENDTODO
+        ########################################
+
+        return loss.data.item(), logits.data
+
+    def save(self, filename: str) -> None:
+        torch.save(self, filename)  # not the correct & safe way to do this
+
+    @classmethod
+    def load(cls, filename: str) -> Self:
+        return torch.load(filename, weights_only=False)  # not the correct & safe way to do this
+
+
 def accuracy(scores: torch.Tensor, targets: torch.Tensor) -> float:
     """
     Args:
