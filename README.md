@@ -24,6 +24,7 @@
 | 3. | [Autograd](assignments/autograd.ipynb)                          | 33 (33) | 10.11.2026 |
 | 4. | [Perceptron autogradem](assignments/perceptron_autograd.ipynb)  | 27 (41) | 24.11.2026 |
 | 5. | [Neural knihovna](assignments/neural_library.ipynb)             | 18 (54) | 1.12.2026  |
+| 6. | [Konvoluční síť](assignments/convolution.ipynb)                 | 22 (40) | 15.12.2026 |
 
 
 ## Nastavení
