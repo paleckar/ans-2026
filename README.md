@@ -3,13 +3,14 @@
 
 ## Přednášky
 
-| #  | datum     | přednáška                                        | obsah                                       |
-|----|-----------|--------------------------------------------------|---------------------------------------------|
-| 0. | 23.9.2026 | [Úvod](slides/ans-00-intro.pdf)                  | podmínky předmětu, úvod                     |
-| 1. | 23.9.2026 | [Lineární klasifikace](slides/ans-01-linear.pdf) | lineární klasifikace, softmax, svm          |
-| 2. | 30.9.2026 | [Optimalizace](slides/ans-02-optimization.pdf)   | optimalizace, gradient, SGD, momentum, Adam |
-| 3. | 7.10.2026 | [Zpětná propagace](slides/ans-03-backprop.pdf)   | zpětná propagace, reverzní aut. derivování  |
-
+| #  | datum      | přednáška                                          | obsah                                         |
+|----|------------|----------------------------------------------------|-----------------------------------------------|
+| 0. | 23.9.2026  | [Úvod](slides/ans-00-intro.pdf)                    | podmínky předmětu, úvod                       |
+| 1. | 23.9.2026  | [Lineární klasifikace](slides/ans-01-linear.pdf)   | lineární klasifikace, softmax, svm            |
+| 2. | 30.9.2026  | [Optimalizace](slides/ans-02-optimization.pdf)     | optimalizace, gradient, SGD, momentum, Adam   |
+| 3. | 7.10.2026  | [Zpětná propagace](slides/ans-03-backprop.pdf)     | zpětná propagace, reverzní aut. derivování    |
+| 4. | 14.10.2026 | [Trénování sítí v praxi I](slides/ans-04-mlp.pdf)  | vícevrstvý perceptron, aktivace, inicializace |
+| 5. | 21.10.2026 | [Trénování sítí v praxi II](slides/ans-04-mlp.pdf) | regularizace, preprocessing, trénování        |
 
 ## Úlohy
 
