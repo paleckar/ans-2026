@@ -222,3 +222,26 @@
       required: false
       params:
         preprocessor_cls: DataPreprocessor
+
+- notebook: adversarial_examples
+  testfile: test_adversarial_examples
+  deadline: 2027-01-05
+  tests:
+    - name: TestPredict
+      points: 2
+      required: false
+      params:
+        predict_fn: predict
+    - name: TestInputGradient
+      points: 3
+      required: false
+      params:
+        input_gradient_fn: input_gradient
+    - name: TestAdversarialSmall
+      points: 5
+      required: false
+    - name: TestGradCAM
+      points: 5
+      required: false
+      params:
+        grad_cam_fn: grad_cam

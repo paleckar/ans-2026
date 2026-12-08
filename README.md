@@ -26,6 +26,7 @@
 | 4. | [Perceptron autogradem](assignments/perceptron_autograd.ipynb)  | 27 (41) | 24.11.2026 |
 | 5. | [Neural knihovna](assignments/neural_library.ipynb)             | 18 (54) | 1.12.2026  |
 | 6. | [Konvoluční síť](assignments/convolution.ipynb)                 | 22 (40) | 15.12.2026 |
+| 7. | [Adversarial examples](assignments/adversarial_examples.ipynb)  | 0 (15)  | 5.1.2027   |
 
 
 ## Nastavení
