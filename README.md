@@ -11,6 +11,11 @@
 | 3. | 7.10.2026  | [Zpětná propagace](slides/ans-03-backprop.pdf)     | zpětná propagace, reverzní aut. derivování    |
 | 4. | 14.10.2026 | [Trénování sítí v praxi I](slides/ans-04-mlp.pdf)  | vícevrstvý perceptron, aktivace, inicializace |
 | 5. | 21.10.2026 | [Trénování sítí v praxi II](slides/ans-04-mlp.pdf) | regularizace, preprocessing, trénování        |
+| 6. | 4.11.2026  | [Konvoluční sítě](slides/ans-05-convolution.pdf)   | konvoluce, pooling, arch., transfer learning  |
+| 7. | 18.11.2025 | [Analýza konv. sítí](slides/ans-06-analysis.pdf)   | vizualizace, adversarialy, style transfer     |
+| 8. | 25.11.2025 | [Rekurentní sítě](slides/ans-07-recurrence.pdf)    | jaz. model, RNN, BPTT, LSTM, GRU, CTC         |
+| 9. | 2.12.2025  | [Attention](slides/ans-08-attention.pdf)           | attention, self att., transformer, GPT, BERT  |
+
 
 ## Úlohy
 
