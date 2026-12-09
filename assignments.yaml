@@ -245,3 +245,52 @@
       required: false
       params:
         grad_cam_fn: grad_cam
+
+- notebook: rnn
+  testfile: test_rnn
+  deadline: 2027-01-05
+  tests:
+    - name: TestTokenizer
+      points: 1
+    - name: TestEmbeddingFunction
+      points: 3
+    - name: TestEmbeddingModule
+      points: 1
+    - name: TestTanhVariable
+      points: 1
+    - name: TestRNNCellModule
+      points: 3
+    - name: TestStackFunction
+      points: 2
+    - name: TestRNNModule
+      points: 2
+    - name: TestLSTMCellModule
+      points: 5
+      required: false
+    - name: TestLSTMModule
+      points: 1
+      required: false
+    - name: TestMakeSequences
+      points: 2
+    - name: TestLanguageModel
+      points: 2
+    - name: TestClipGradNorm
+      points: 2
+      required: false
+    - name: TestLanguageModelClipping
+      points: 1
+      required: false
+    - name: TestCharRNN
+      points: 1
+      params:
+        backbone_cls: CharRNN
+    - name: TestGenerate
+      points: 3
+    - name: TestValLoss160
+      points: 2
+    - name: TestValLoss145
+      points: 3
+      required: false
+    - name: TestValLoss138
+      points: 5
+      required: false

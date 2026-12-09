@@ -282,6 +282,92 @@ class MaxPool2dFunction(Function):
         return (dinput,)
 
 
+class EmbeddingFunction(Function):
+    @staticmethod
+    def forward(input: torch.Tensor, weight: torch.Tensor) -> tuple[torch.Tensor, tuple]:
+        """
+        Args:
+            input: tensor of integer indices (dtype torch.long) of arbitrary shape (*)
+            weight: embedding matrix; shape (num_embeddings, embedding_dim)
+        Returns:
+            output: rows of `weight` selected by `input`; shape (*, embedding_dim)
+            cache: tuple of intermediate results to use in backward
+        """
+
+        ########################################
+        # TODO: implement
+
+        raise NotImplementedError
+
+        # ENDTODO
+        ########################################
+
+        return output, cache
+
+    @staticmethod
+    def backward(doutput: torch.Tensor, cache=()) -> tuple[torch.Tensor | None, ...]:
+        """
+        Args:
+            doutput: gradient w.r.t. output of the forward pass; shape (*, embedding_dim)
+            cache: cache from the forward pass
+        Returns:
+            tuple of gradients w.r.t. input (None, since indices are not differentiable) and weight
+        """
+
+        ########################################
+        # TODO: implement
+
+        raise NotImplementedError
+
+        # ENDTODO
+        ########################################
+
+        return None, dweight
+
+
+class StackFunction(Function):
+    @staticmethod
+    def forward(*inputs: torch.Tensor, dim: int = 0) -> tuple[torch.Tensor, tuple]:
+        """
+        Args:
+            inputs: sequence of tensors, all of the same shape
+            dim: new dimension along which the inputs are stacked, see torch.stack
+        Returns:
+            output: stacked tensor; e.g. for dim=1 and inputs of shape (N, D) the output has shape (N, len(inputs), D)
+            cache: tuple of intermediate results to use in backward
+        """
+
+        ########################################
+        # TODO: implement
+
+        raise NotImplementedError
+
+        # ENDTODO
+        ########################################
+
+        return output, cache
+
+    @staticmethod
+    def backward(doutput: torch.Tensor, cache=()) -> tuple[torch.Tensor, ...]:
+        """
+        Args:
+            doutput: gradient w.r.t. output of the forward pass
+            cache: cache from the forward pass
+        Returns:
+            tuple of gradients w.r.t. each of the inputs
+        """
+
+        ########################################
+        # TODO: implement
+
+        raise NotImplementedError
+
+        # ENDTODO
+        ########################################
+
+        return dinputs
+
+
 class Module:
     def __init__(self) -> None:
         self.training = True
@@ -556,6 +642,194 @@ class Sequential(Module):
 
         # ENDTODO
         ########################################
+
+
+class Embedding(Module):
+    def __init__(self, num_embeddings: int, embedding_dim: int) -> None:
+        super().__init__()
+
+        self.num_embeddings = num_embeddings
+        self.embedding_dim = embedding_dim
+
+        ########################################
+        # TODO: initialize weight from the standard normal distribution N(0, 1)
+
+        self.weight = ...
+
+        # ENDTODO
+        ########################################
+
+    def forward(self, x: torch.Tensor | Variable) -> Variable:
+        ########################################
+        # TODO: implement
+
+        raise NotImplementedError
+
+        # ENDTODO
+        ########################################
+
+
+class RNNCell(Module):
+    def __init__(self, input_size: int, hidden_size: int) -> None:
+        super().__init__()
+
+        self.input_size = input_size
+        self.hidden_size = hidden_size
+
+        ########################################
+        # TODO: initialize weight_ih, weight_hh, bias_ih, bias_hh from U(-1/sqrt(hidden_size), 1/sqrt(hidden_size))
+
+        self.weight_ih = ...
+        self.weight_hh = ...
+        self.bias_ih = ...
+        self.bias_hh = ...
+
+        # ENDTODO
+        ########################################
+
+    def forward(self, x: Variable, h: Variable | None = None) -> Variable:
+        """
+        Args:
+            x: input at the current time step; shape (num_samples, input_size)
+            h: hidden state from the previous time step; shape (num_samples, hidden_size); zeros if None
+        Returns:
+            h_next: new hidden state; shape (num_samples, hidden_size)
+        """
+        ########################################
+        # TODO: implement
+
+        raise NotImplementedError
+
+        # ENDTODO
+        ########################################
+
+
+class RNN(Module):
+    def __init__(self, input_size: int, hidden_size: int) -> None:
+        super().__init__()
+
+        self.input_size = input_size
+        self.hidden_size = hidden_size
+
+        ########################################
+        # TODO: initialize the recurrent cell (RNNCell)
+
+        self.cell = ...
+
+        # ENDTODO
+        ########################################
+
+    def forward(self, x: Variable, h: Variable | None = None) -> tuple[Variable, Variable]:
+        """
+        Args:
+            x: input sequence; shape (num_samples, seq_len, input_size)
+            h: initial hidden state; shape (num_samples, hidden_size); zeros if None
+        Returns:
+            output: hidden states of all time steps; shape (num_samples, seq_len, hidden_size)
+            h_last: hidden state after the last time step; shape (num_samples, hidden_size)
+        """
+        ########################################
+        # TODO: implement
+
+        raise NotImplementedError
+
+        # ENDTODO
+        ########################################
+
+
+class LSTMCell(Module):
+    def __init__(self, input_size: int, hidden_size: int) -> None:
+        super().__init__()
+
+        self.input_size = input_size
+        self.hidden_size = hidden_size
+
+        ########################################
+        # TODO: initialize weight_ih, weight_hh, bias_ih, bias_hh from U(-1/sqrt(hidden_size), 1/sqrt(hidden_size))
+
+        # the parameters of all four gates are stacked in the order: input, forget, cell (candidate), output
+
+        self.weight_ih = ...
+        self.weight_hh = ...
+        self.bias_ih = ...
+        self.bias_hh = ...
+
+        # ENDTODO
+        ########################################
+
+    def forward(
+        self, x: Variable, state: tuple[Variable, Variable] | None = None
+    ) -> tuple[Variable, Variable]:
+        """
+        Args:
+            x: input at the current time step; shape (num_samples, input_size)
+            state: pair (h, c) of hidden and cell states from the previous time step, each of shape
+                   (num_samples, hidden_size); zeros if None
+        Returns:
+            state_next: pair (h_next, c_next) of the new hidden and cell states
+        """
+        ########################################
+        # TODO: implement
+
+        raise NotImplementedError
+
+        # ENDTODO
+        ########################################
+
+
+class LSTM(Module):
+    def __init__(self, input_size: int, hidden_size: int) -> None:
+        super().__init__()
+
+        self.input_size = input_size
+        self.hidden_size = hidden_size
+
+        ########################################
+        # TODO: initialize the recurrent cell (LSTMCell)
+
+        self.cell = ...
+
+        # ENDTODO
+        ########################################
+
+    def forward(
+        self, x: Variable, state: tuple[Variable, Variable] | None = None
+    ) -> tuple[Variable, tuple[Variable, Variable]]:
+        """
+        Args:
+            x: input sequence; shape (num_samples, seq_len, input_size)
+            state: initial pair (h, c), each of shape (num_samples, hidden_size); zeros if None
+        Returns:
+            output: hidden states h of all time steps; shape (num_samples, seq_len, hidden_size)
+            state_last: pair (h, c) after the last time step
+        """
+        ########################################
+        # TODO: implement
+
+        raise NotImplementedError
+
+        # ENDTODO
+        ########################################
+
+
+def clip_grad_norm(parameters: list[Variable], max_norm: float) -> float:
+    """
+    Rescales gradients of `parameters` in-place so that their total L2 norm (as if all the gradients were concatenated
+    into a single vector) does not exceed `max_norm`. Parameters without a gradient (grad is None) are skipped.
+
+    Args:
+        parameters: list of parameters
+        max_norm: maximum allowed total norm of the gradients
+    Returns:
+        total_norm: total norm of the gradients before clipping
+    """
+    ########################################
+    # TODO: implement
+
+    raise NotImplementedError
+
+    # ENDTODO
+    ########################################
 
 
 class Optimizer:
