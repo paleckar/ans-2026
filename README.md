@@ -3,18 +3,19 @@
 
 ## Přednášky
 
-| #  | datum      | přednáška                                          | obsah                                         |
-|----|------------|----------------------------------------------------|-----------------------------------------------|
-| 0. | 23.9.2026  | [Úvod](slides/ans-00-intro.pdf)                    | podmínky předmětu, úvod                       |
-| 1. | 23.9.2026  | [Lineární klasifikace](slides/ans-01-linear.pdf)   | lineární klasifikace, softmax, svm            |
-| 2. | 30.9.2026  | [Optimalizace](slides/ans-02-optimization.pdf)     | optimalizace, gradient, SGD, momentum, Adam   |
-| 3. | 7.10.2026  | [Zpětná propagace](slides/ans-03-backprop.pdf)     | zpětná propagace, reverzní aut. derivování    |
-| 4. | 14.10.2026 | [Trénování sítí v praxi I](slides/ans-04-mlp.pdf)  | vícevrstvý perceptron, aktivace, inicializace |
-| 5. | 21.10.2026 | [Trénování sítí v praxi II](slides/ans-04-mlp.pdf) | regularizace, preprocessing, trénování        |
-| 6. | 4.11.2026  | [Konvoluční sítě](slides/ans-05-convolution.pdf)   | konvoluce, pooling, arch., transfer learning  |
-| 7. | 18.11.2025 | [Analýza konv. sítí](slides/ans-06-analysis.pdf)   | vizualizace, adversarialy, style transfer     |
-| 8. | 25.11.2025 | [Rekurentní sítě](slides/ans-07-recurrence.pdf)    | jaz. model, RNN, BPTT, LSTM, GRU, CTC         |
-| 9. | 2.12.2025  | [Attention](slides/ans-08-attention.pdf)           | attention, self att., transformer, GPT, BERT  |
+| #   | datum      | přednáška                                          | obsah                                              |
+|-----|------------|----------------------------------------------------|----------------------------------------------------|
+| 0.  | 23.9.2026  | [Úvod](slides/ans-00-intro.pdf)                    | podmínky předmětu, úvod                            |
+| 1.  | 23.9.2026  | [Lineární klasifikace](slides/ans-01-linear.pdf)   | lineární klasifikace, softmax, svm                 |
+| 2.  | 30.9.2026  | [Optimalizace](slides/ans-02-optimization.pdf)     | optimalizace, gradient, SGD, momentum, Adam        |
+| 3.  | 7.10.2026  | [Zpětná propagace](slides/ans-03-backprop.pdf)     | zpětná propagace, reverzní aut. derivování         |
+| 4.  | 14.10.2026 | [Trénování sítí v praxi I](slides/ans-04-mlp.pdf)  | vícevrstvý perceptron, aktivace, inicializace      |
+| 5.  | 21.10.2026 | [Trénování sítí v praxi II](slides/ans-04-mlp.pdf) | regularizace, preprocessing, trénování             |
+| 6.  | 4.11.2026  | [Konvoluční sítě](slides/ans-05-convolution.pdf)   | konvoluce, pooling, arch., transfer learning       |
+| 7.  | 18.11.2026 | [Analýza konv. sítí](slides/ans-06-analysis.pdf)   | vizualizace, adversarialy, style transfer          |
+| 8.  | 25.11.2026 | [Rekurentní sítě](slides/ans-07-recurrence.pdf)    | jaz. model, RNN, BPTT, LSTM, GRU, CTC              |
+| 9.  | 2.12.2026  | [Attention](slides/ans-08-attention.pdf)           | attention, self att., transformer, GPT, BERT       |
+| 10. | 9.12.2026  | [Generativní modely](slides/ans-09-generative.pdf) | autoenkodér, VAE, GAN, pix2pix, CycleGAN, StyleGAN |
 
 
 ## Úlohy
